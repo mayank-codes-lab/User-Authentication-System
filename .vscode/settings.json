@@ -1,0 +1,8 @@
+{
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "c:\\Users\\MAYANK\\Downloads\\mysql-connector-j-9.5.0\\mysql-connector-j-9.5.0\\mysql-connector-j-9.5.0.jar",
+        "c:\\Users\\MAYANK\\Downloads\\jbcrypt-0.4 (2).jar"
+    ],
+    "java.debug.settings.onBuildFailureProceed": true
+}

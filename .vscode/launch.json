@@ -1,0 +1,49 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "TestBcrypt",
+            "request": "launch",
+            "mainClass": "dao.TestBcrypt",
+            "projectName": "USER_AUTHN_b31f127c"
+        },
+        {
+            "type": "java",
+            "name": "MainApp",
+            "request": "launch",
+            "mainClass": "main.MainApp",
+            "projectName": "USER_AUTHN_b31f127c"
+        },
+        {
+            "type": "java",
+            "name": "Test",
+            "request": "launch",
+            "mainClass": "Test",
+            "projectName": "USER_AUTHN_b31f127c"
+        },
+        {
+            "type": "java",
+            "name": "UserDAO",
+            "request": "launch",
+            "mainClass": "UserDAO",
+            "projectName": "USER_AUTHN_b31f127c"
+        },
+        {
+            "type": "java",
+            "name": "DBConnection",
+            "request": "launch",
+            "mainClass": "DBConnection",
+            "projectName": "USER_AUTHN_b31f127c"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        }
+    ]
+}
